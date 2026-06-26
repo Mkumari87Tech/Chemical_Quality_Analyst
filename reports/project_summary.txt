@@ -1,0 +1,14 @@
+
+QUALITY CONTROL PROJECT SUMMARY
+
+Total Batches: 30
+
+Passed Batches: 22
+
+Failed Batches: 8
+
+Pass Rate: 73.33 %
+
+Average Purity: 97.67
+
+Average Moisture: 0.75
